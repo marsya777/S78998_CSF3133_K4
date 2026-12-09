@@ -1,0 +1,77 @@
+/* ===== General page styles ===== */
+html { scroll-behavior: smooth; }              /* smooth scrolling for the side navigation links */
+body { font-family: Arial, sans-serif; margin: 0; }
+
+/* Leave space on the left so the fixed navigation does not cover the content */
+.main-content { margin-left: 160px; padding-bottom: 40px; }
+.main-content section { padding: 0 15px; }
+.main-content h2 { margin-top: 25px; }
+
+/* ===== Step 5: fixed vertical side navigation ===== */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 160px;
+  height: 100%;
+  background-color: #2e7d32;
+  padding-top: 20px;
+}
+.sidenav a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s;           /* smooth hover effect */
+}
+.sidenav a:hover { background-color: #1b5e20; padding-left: 28px; }
+
+/* ===== Banner: text on image with transparent background ===== */
+.banner { position: relative; padding: 0; }    /* Error 1 fixed: relative instead of static */
+.banner img { display: block; width: 100%; height: 300px; object-fit: cover; }
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  color: white;
+  padding: 10px 20px;
+  background-color: rgba(0, 0, 0, 0.5);        /* Error 2 fixed: transparent background */
+  text-align: center;
+}
+#home { padding: 0; }
+
+/* ===== Slideshow ===== */
+.slide { display: none; }
+.slide img { width: 100%; height: 250px; object-fit: cover; }
+
+/* ===== Progress bar ===== */
+.progress-container { background: #e0e0e0; height: 20px; }
+.progress-bar { background: #4caf50; height: 100%; width: 0; transition: width 0.3s; }
+#percent { font-weight: bold; }
+.full-msg { color: #c62828; font-weight: bold; min-height: 1.2em; }
+#join, #reset { padding: 8px 16px; font-size: 1rem; cursor: pointer; }
+#join:disabled { background-color: #cccccc; color: #666666; cursor: not-allowed; }  /* disabled Join button */
+
+/* ===== FAQ collapsible sections ===== */
+.collapsible {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  margin-top: 6px;
+  font-size: 1rem;
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  cursor: pointer;
+}
+.collapsible:hover { background-color: #c8e6c9; }
+.content { display: none; padding: 10px; background: #f1f1f1; }
+
+/* ===== Small screens: navigation goes to the top so it does not cover content ===== */
+@media (max-width: 600px) {
+  .sidenav { position: static; width: 100%; height: auto; padding-top: 0; }
+  .sidenav a { display: inline-block; padding: 10px 12px; }
+  .main-content { margin-left: 0; }
+}

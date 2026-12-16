@@ -1,0 +1,48 @@
+/* Theme variables that override Bootstrap */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: Inter, Arial, sans-serif;
+}
+
+/* Second Google Font for headings, readable paragraphs */
+h1, h2, h3, .navbar-brand { font-family: Montserrat, sans-serif; }
+p { line-height: 1.6; }
+section { scroll-margin-top: 60px; }
+
+/* Navigation and current link */
+.navbar { background-color: #6D28D9; }
+.navbar-brand { font-size: 1.4rem; text-align: center; }
+.navbar-dark .navbar-nav .nav-link.active { color: #FBBF24; border-bottom: 2px solid #FBBF24; }
+
+/* Buttons need their own variables in Bootstrap 5.3 */
+.btn-primary {
+  --bs-btn-bg: #FBBF24;
+  --bs-btn-border-color: #FBBF24;
+  --bs-btn-color: #1E1B4B;
+  --bs-btn-hover-bg: #F59E0B;
+  --bs-btn-hover-border-color: #F59E0B;
+  --bs-btn-hover-color: #1E1B4B;
+  --bs-btn-active-bg: #F59E0B;
+  --bs-btn-active-border-color: #F59E0B;
+  --bs-btn-active-color: #1E1B4B;
+}
+
+/* Header with cover background and white text */
+.hero { background-image: linear-gradient(135deg, #1E1B4B, #6D28D9); background-size: cover; color: #fff; }
+
+/* Section heading underline */
+.heading { display: inline-block; border-bottom: 3px solid #FBBF24; padding-bottom: 6px; margin-bottom: 24px; }
+
+/* Product cards that lift on hover */
+.card { border-radius: 10px; transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15); }
+.thumb { height: 150px; background-size: cover; border-radius: 9px 9px 0 0; }
+.thumb-1 { background-image: linear-gradient(135deg, #C4B5FD, #6D28D9); }
+.thumb-2 { background-image: linear-gradient(135deg, #FBBF24, #6D28D9); }
+.thumb-3 { background-image: linear-gradient(135deg, #A5B4FC, #1E1B4B); }
+.price { color: #6D28D9; font-weight: bold; }
+
+/* Contact section and footer */
+#contact { background-color: #F5F3FF; }
+footer { background-color: #1E1B4B; color: #fff; text-align: center; padding: 20px; }
